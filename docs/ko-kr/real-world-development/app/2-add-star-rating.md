@@ -120,7 +120,7 @@ AI가 생성한 모든 변경 내용은 작더라도 병합하기 전에 검토�
 - [GitHub Copilot app 정보][about-copilot-app]
 - [GitHub Copilot app으로 이슈 및 끌어오기 요청 관리][managing-issues-prs]
 
-[prior-lesson]: ../1-install-copilot-app/#github-copilot-app-설치-및-구성
+[prior-lesson]: ../1-install-copilot-app/#앱-설치-및-구성
 [next-lesson]: ../3-agent-modes/
 [agent-sessions]: https://docs.github.com/copilot/how-tos/github-copilot-app/agent-sessions
 [about-copilot-app]: https://docs.github.com/copilot/concepts/agents/github-copilot-app
